@@ -31,6 +31,6 @@ async function getData() {
    icon.src =`https://openweathermap.org/img/wn/${weatherData.weather[0].icon}@2x.png`;
 }
 
-const apiKey ="6a6c3eea497dd990c8a2076e70fd1025";
+const apiKey ="";
 
 //openweather Api is used 
